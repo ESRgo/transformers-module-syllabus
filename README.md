@@ -1,10 +1,21 @@
-# Transformers Module — Course Syllabus
+# ESRgo 
+## Transformers Module Course Syllabus
 
-A practical module on dry-type and distribution transformers for electrical students and apprentices: identifying terminals (H/X, X0, X1…), grounding and bonding the secondary, setting taps, and sizing conductors and overcurrent protection for common transformer configurations.
+    dry-type and distribution transformers 
+    identifying terminals (H/X, X0, X1…)
+    grounding and bonding the secondary
+    setting taps
+    sizing conductors 
+    overcurrent protection 
+    transformer configurations
+
+
 
 > **Code references** are to the NFPA 70, *National Electrical Code* (NEC), 2023 edition. Always check the edition adopted locally and the requirements of the Authority Having Jurisdiction (AHJ).
 
 ---
+
+
 
 ## Learning Objectives
 
