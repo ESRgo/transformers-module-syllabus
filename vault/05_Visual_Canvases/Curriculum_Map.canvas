@@ -1,0 +1,314 @@
+{
+  "nodes": [
+    {
+      "id": "grp-instructor",
+      "type": "group",
+      "x": -960,
+      "y": -440,
+      "width": 1920,
+      "height": 260,
+      "color": "6",
+      "label": "Instructor Curriculum Hub"
+    },
+    {
+      "id": "grp-units",
+      "type": "group",
+      "x": -960,
+      "y": -120,
+      "width": 1920,
+      "height": 280,
+      "color": "5",
+      "label": "7-Unit Core Curriculum Sequence"
+    },
+    {
+      "id": "grp-labs",
+      "type": "group",
+      "x": -960,
+      "y": 220,
+      "width": 1920,
+      "height": 260,
+      "color": "4",
+      "label": "Graded Labs & Assessments (100% Total)"
+    },
+    {
+      "id": "grp-shopfloor",
+      "type": "group",
+      "x": -960,
+      "y": 540,
+      "width": 1920,
+      "height": 260,
+      "color": "2",
+      "label": "Shop-Floor Quick Reference Cards (Student Pocket Portal)"
+    },
+    {
+      "id": "home",
+      "type": "file",
+      "file": "00_Home.md",
+      "x": -920,
+      "y": -380,
+      "width": 320,
+      "height": 160,
+      "color": "1"
+    },
+    {
+      "id": "inst-dash",
+      "type": "file",
+      "file": "01_Instructor_Hub/Instructor_Dashboard.md",
+      "x": -520,
+      "y": -380,
+      "width": 320,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "id": "inst-pacing",
+      "type": "file",
+      "file": "01_Instructor_Hub/Pacing_and_Delivery_Guide.md",
+      "x": -140,
+      "y": -380,
+      "width": 320,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "id": "inst-safety",
+      "type": "file",
+      "file": "01_Instructor_Hub/Lab_Prep_and_Safety_Protocol.md",
+      "x": 240,
+      "y": -380,
+      "width": 320,
+      "height": 160,
+      "color": "1"
+    },
+    {
+      "id": "inst-rubric",
+      "type": "file",
+      "file": "01_Instructor_Hub/Grading_Rubrics_and_Answer_Keys.md",
+      "x": 620,
+      "y": -380,
+      "width": 300,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "id": "u1",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_01_Transformer_Fundamentals.md",
+      "x": -920,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "u2",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_02_Terminal_Markings.md",
+      "x": -650,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "u3",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_03_Grounding_and_Bonding_X0.md",
+      "x": -380,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "u4",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_04_Primary_Taps.md",
+      "x": -110,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "u5",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_05_Conductors_and_OCPD_Sizing.md",
+      "x": 160,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "u6",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_06_Transformer_Configurations.md",
+      "x": 430,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "u7",
+      "type": "file",
+      "file": "02_Curriculum_Units/Unit_07_Installation_Testing_and_Safety.md",
+      "x": 700,
+      "y": -60,
+      "width": 240,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "a1",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Assessment_01_Nameplate_and_Terminals_Quiz.md",
+      "x": -920,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "l2",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Lab_02_Single_Phase_Series_Parallel.md",
+      "x": -620,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "l3",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Lab_03_Delta_Wye_and_X0_Bonding.md",
+      "x": -320,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "l4",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Lab_04_Primary_Taps_and_Voltage_Measurement.md",
+      "x": -20,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "a5",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Assessment_05_Sizing_Worksheet.md",
+      "x": 280,
+      "y": 280,
+      "width": 260,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "a6",
+      "type": "file",
+      "file": "04_Labs_and_Assessments/Assessment_06_Final_Practical_and_Written_Exam.md",
+      "x": 600,
+      "y": 280,
+      "width": 320,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "sf-hub",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Shop_Floor_Hub.md",
+      "x": -920,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-wiring",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Terminal_Markings_and_Wiring_Cards.md",
+      "x": -650,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-x0",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Grounding_and_Bonding_X0_Guide.md",
+      "x": -380,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-taps",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Tap_Setting_Field_Guide.md",
+      "x": -110,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-sizing",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Sizing_Formulas_and_NEC_Tables.md",
+      "x": 160,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-test",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Testing_Commissioning_and_Troubleshooting.md",
+      "x": 430,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    },
+    {
+      "id": "sf-nec",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/NEC_2023_Quick_Index.md",
+      "x": 700,
+      "y": 600,
+      "width": 240,
+      "height": 160,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    { "id": "e-u1-u2", "fromNode": "u1", "fromSide": "right", "toNode": "u2", "toSide": "left" },
+    { "id": "e-u2-u3", "fromNode": "u2", "fromSide": "right", "toNode": "u3", "toSide": "left" },
+    { "id": "e-u3-u4", "fromNode": "u3", "fromSide": "right", "toNode": "u4", "toSide": "left" },
+    { "id": "e-u4-u5", "fromNode": "u4", "fromSide": "right", "toNode": "u5", "toSide": "left" },
+    { "id": "e-u5-u6", "fromNode": "u5", "fromSide": "right", "toNode": "u6", "toSide": "left" },
+    { "id": "e-u6-u7", "fromNode": "u6", "fromSide": "right", "toNode": "u7", "toSide": "left" },
+    { "id": "e-u1-a1", "fromNode": "u1", "fromSide": "bottom", "toNode": "a1", "toSide": "top", "label": "10%" },
+    { "id": "e-u2-l2", "fromNode": "u2", "fromSide": "bottom", "toNode": "l2", "toSide": "top", "label": "15%" },
+    { "id": "e-u3-l3", "fromNode": "u3", "fromSide": "bottom", "toNode": "l3", "toSide": "top", "label": "15%" },
+    { "id": "e-u4-l4", "fromNode": "u4", "fromSide": "bottom", "toNode": "l4", "toSide": "top", "label": "10%" },
+    { "id": "e-u5-a5", "fromNode": "u5", "fromSide": "bottom", "toNode": "a5", "toSide": "top", "label": "20%" },
+    { "id": "e-u6-a6", "fromNode": "u6", "fromSide": "bottom", "toNode": "a6", "toSide": "top", "label": "30% Final" },
+    { "id": "e-u7-a6", "fromNode": "u7", "fromSide": "bottom", "toNode": "a6", "toSide": "top", "label": "30% Final" },
+    { "id": "e-l2-sfw", "fromNode": "l2", "fromSide": "bottom", "toNode": "sf-wiring", "toSide": "top" },
+    { "id": "e-l3-sfx", "fromNode": "l3", "fromSide": "bottom", "toNode": "sf-x0", "toSide": "top" },
+    { "id": "e-l4-sft", "fromNode": "l4", "fromSide": "bottom", "toNode": "sf-taps", "toSide": "top" },
+    { "id": "e-a5-sfs", "fromNode": "a5", "fromSide": "bottom", "toNode": "sf-sizing", "toSide": "top" },
+    { "id": "e-a6-sftest", "fromNode": "a6", "fromSide": "bottom", "toNode": "sf-test", "toSide": "top" }
+  ]
+}

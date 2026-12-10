@@ -1,0 +1,12 @@
+{
+  "attachmentFolderPath": "99_Attachments",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "strictLineBreaks": false,
+  "readableLineLength": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showFrontmatter": true,
+  "propertiesInDocument": "visible"
+}

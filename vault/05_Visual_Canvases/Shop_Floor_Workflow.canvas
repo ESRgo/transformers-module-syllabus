@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "id": "hdr-safety",
+      "type": "text",
+      "x": -800,
+      "y": -360,
+      "width": 1600,
+      "height": 110,
+      "color": "1",
+      "text": "# ⚡ SHOP-FLOOR TRANSFORMER INSTALLATION & COMMISSIONING WORKFLOW\n**STOP:** Apply personal LOTO + Live–Dead–Live CAT III/IV verification before touching any conductor, jumper, bonding strap, or tap link. Energize ONLY under instructor supervision."
+    },
+    {
+      "id": "step1",
+      "type": "text",
+      "x": -800,
+      "y": -180,
+      "width": 340,
+      "height": 200,
+      "color": "5",
+      "text": "### 1. Nameplate & Clearances\n- Log kVA, Vp/Vs, %Z, Polarity, Tap Chart\n- Verify ventilation (**NEC 450.9**)\n- Verify working space (**NEC 110.26**) & access (**450.13**)\n- Loosen shipping bolts on isolation pads"
+    },
+    {
+      "id": "step2",
+      "type": "text",
+      "x": -380,
+      "y": -180,
+      "width": 340,
+      "height": 200,
+      "color": "5",
+      "text": "### 2. Size Conductors & OCPD\n- Calc Pri & Sec FLA\n- Size Pri/Sec OCPD (**Table 450.3(B)** & **240.6**)\n- Size Sec Taps (**240.21(C)** — ampacity ≥ OCPD!)\n- Size GEC (**250.66**) & SBJ/SSBJ (**250.102(C)(1)**)"
+    },
+    {
+      "id": "step3",
+      "type": "text",
+      "x": 40,
+      "y": -180,
+      "width": 340,
+      "height": 200,
+      "color": "2",
+      "text": "### 3. Wire Terminals (De-Energized)\n- Land `H1–H3` (Pri) & `X1–X3`, `X0` (Sec)\n- 1Φ `X1–X4`: Series = `X2–X3`; Parallel = `X1–X3` & `X2–X4`\n- High-Leg Δ: mark high leg **ORANGE (110.15)**\n- Torque & witness-mark all lugs"
+    },
+    {
+      "id": "step4",
+      "type": "text",
+      "x": 460,
+      "y": -180,
+      "width": 340,
+      "height": 200,
+      "color": "1",
+      "text": "### 4. Bond `X0` at ONE Point Only\n- Install **SBJ** at transformer OR first disconnect (**NEC 250.30(A)(1)**)\n- Land **GEC** & **SSBJ** + Primary EGC\n- **REMOVE** bonding screw in downstream panel (prevent **NEC 250.6** objectionable current!)"
+    },
+    {
+      "id": "step5",
+      "type": "text",
+      "x": 460,
+      "y": 120,
+      "width": 340,
+      "height": 200,
+      "color": "3",
+      "text": "### 5. Set Taps & Pre-Test (Dead)\n- Match tap links identically on **Ph A, B, C**\n- Lift `X0` SBJ → **Megger** `H–G`, `X–G`, `H–X`\n- Discharge windings → **REINSTALL & TORQUE `X0` SBJ!**\n- Pass **Instructor Stage 1 Dead Check**"
+    },
+    {
+      "id": "step6",
+      "type": "text",
+      "x": 40,
+      "y": 120,
+      "width": 340,
+      "height": 200,
+      "color": "4",
+      "text": "### 6. Supervised Energization\n- Secondary main breaker OPEN\n- Clear area, wear NFPA 70E PPE, remove LOTO\n- Energize primary — listen for smooth 60 Hz hum\n- Measure `L–L`, `L–N`, `L–G`, `X0–G (~0 V)`"
+    },
+    {
+      "id": "step7",
+      "type": "text",
+      "x": -380,
+      "y": 120,
+      "width": 340,
+      "height": 200,
+      "color": "4",
+      "text": "### 7. Adjust Taps & Phase Rotation\n- Secondary too high? → De-energize/LOTO → **FCAN (+%)** tap\n- Secondary too low? → De-energize/LOTO → **FCBN (-%)** tap\n- Verify **A–B–C phase rotation** before 3Φ motors!"
+    },
+    {
+      "id": "ref-card",
+      "type": "file",
+      "file": "03_Shop_Floor_Reference/Testing_Commissioning_and_Troubleshooting.md",
+      "x": -800,
+      "y": 120,
+      "width": 340,
+      "height": 200,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    { "id": "e1-2", "fromNode": "step1", "fromSide": "right", "toNode": "step2", "toSide": "left" },
+    { "id": "e2-3", "fromNode": "step2", "fromSide": "right", "toNode": "step3", "toSide": "left" },
+    { "id": "e3-4", "fromNode": "step3", "fromSide": "right", "toNode": "step4", "toSide": "left" },
+    { "id": "e4-5", "fromNode": "step4", "fromSide": "bottom", "toNode": "step5", "toSide": "top", "label": "Still Dead / LOTO" },
+    { "id": "e5-6", "fromNode": "step5", "fromSide": "left", "toNode": "step6", "toSide": "right", "label": "Dead Check Passed" },
+    { "id": "e6-7", "fromNode": "step6", "fromSide": "left", "toNode": "step7", "toSide": "right" },
+    { "id": "e7-ref", "fromNode": "step7", "fromSide": "left", "toNode": "ref-card", "toSide": "right", "label": "Fault?" }
+  ]
+}

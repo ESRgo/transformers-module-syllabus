@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1796870222000,
+      "path": "00_Home.md",
+      "title": "Home — ESRgo Transformers Vault"
+    },
+    {
+      "type": "group",
+      "ctime": 1796870222000,
+      "title": "Student Shop-Floor Reference",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Shop_Floor_Hub.md",
+          "title": "Shop-Floor Hub"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Terminal_Markings_and_Wiring_Cards.md",
+          "title": "Terminal Markings & Wiring Cards"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Grounding_and_Bonding_X0_Guide.md",
+          "title": "X0 Grounding & Bonding Guide"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Tap_Setting_Field_Guide.md",
+          "title": "Tap Setting Field Guide"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Sizing_Formulas_and_NEC_Tables.md",
+          "title": "Sizing Formulas & NEC Tables"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/Testing_Commissioning_and_Troubleshooting.md",
+          "title": "Testing, Commissioning & Troubleshooting"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "03_Shop_Floor_Reference/NEC_2023_Quick_Index.md",
+          "title": "NEC 2023 Quick Index"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1796870222000,
+      "title": "Instructor Curriculum Hub",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "01_Instructor_Hub/Instructor_Dashboard.md",
+          "title": "Instructor Dashboard"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "01_Instructor_Hub/Pacing_and_Delivery_Guide.md",
+          "title": "Pacing & Delivery Guide"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "01_Instructor_Hub/Lab_Prep_and_Safety_Protocol.md",
+          "title": "Lab Prep & Safety Protocol"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "01_Instructor_Hub/Grading_Rubrics_and_Answer_Keys.md",
+          "title": "Grading Rubrics & Answer Keys"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1796870222000,
+      "title": "Visual Maps",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "05_Visual_Canvases/Curriculum_Map.canvas",
+          "title": "Curriculum Map Canvas"
+        },
+        {
+          "type": "file",
+          "ctime": 1796870222000,
+          "path": "05_Visual_Canvases/Shop_Floor_Workflow.canvas",
+          "title": "Shop-Floor Workflow Canvas"
+        }
+      ]
+    }
+  ]
+}
